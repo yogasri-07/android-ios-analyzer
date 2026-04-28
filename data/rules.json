@@ -1,0 +1,15 @@
+{
+  "android": {
+    "kill_threshold": 85,
+    "has_compression": false,
+    "priorities": ["cached", "background", "perceptible", "visible", "foreground"],
+    "efficiency_multiplier": 0.85
+  },
+  "ios": {
+    "kill_threshold": 92,
+    "has_compression": true,
+    "compression_rate": 0.5,
+    "priorities": ["suspended", "background", "foreground"],
+    "efficiency_multiplier": 0.95
+  }
+}
